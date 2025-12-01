@@ -4,7 +4,7 @@ This is my home page! My name is Denny Nguyen and I am a student at [Cal State F
 
 ## Computer Science Projects
 
-My GitHub page is http://github.com/DennyHNguyen.
+My GitHub page is [http://github.com/DennyHNguyen](http://github.com/DennyHNguyen).
 
 ### CPSC 120
 
